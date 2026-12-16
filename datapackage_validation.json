@@ -1,19 +1,20 @@
 {
   "version": "4.16.6",
-  "time": 3.702,
+  "time": 2.778,
   "errors": [],
   "tasks": [
     {
       "resource": {
+        "path": "data/busca-e-salvamento.csv",
+        "name": "busca-e-salvamento",
+        "profile": "tabular-data-resource",
+        "scheme": "file",
+        "format": "csv",
+        "hashing": "md5",
+        "encoding": "utf-8-sig",
         "dialect": {
           "delimiter": ";"
         },
-        "encoding": "utf-8-sig",
-        "format": "csv",
-        "hashing": "md5",
-        "name": "busca-e-salvamento",
-        "path": "data/busca-e-salvamento.csv",
-        "profile": "tabular-data-resource",
         "schema": {
           "fields": [
             {
@@ -54,8 +55,8 @@
             }
           ]
         },
-        "scheme": "file",
-        "title": "Busca e Salvamento",
+        "title": "Insira um título humanamente legível para este recurso.",
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
         "stats": {
           "hash": "b9559f7370f46eb5ff2c5460614a2aa8",
           "bytes": 19478893,
@@ -63,7 +64,7 @@
           "rows": 187463
         }
       },
-      "time": 3.69,
+      "time": 2.77,
       "scope": [
         "hash-count-error",
         "byte-count-error",
