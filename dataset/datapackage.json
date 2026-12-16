@@ -1,18 +1,20 @@
 {
-  "name": "cbmmg_busca_salvamento",
+  "name": "cbmmg_explosao_e_incendio",
   "owner_org": "corpo-de-bombeiros-militar-do-estado-de-minas-gerais",
   "profile": "data-package",
+  "title": "Explosão e Incêndio",
   "resources": [
     {
+      "path": "data/busca-e-salvamento.csv",
+      "name": "busca-e-salvamento",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8-sig",
       "dialect": {
         "delimiter": ";"
       },
-      "encoding": "utf-8-sig",
-      "format": "csv",
-      "hashing": "md5",
-      "name": "busca-e-salvamento",
-      "path": "data/busca-e-salvamento.csv",
-      "profile": "tabular-data-resource",
       "schema": {
         "fields": [
           {
@@ -53,9 +55,8 @@
           }
         ]
       },
-      "scheme": "file",
-      "title": "Busca e Salvamento"
+      "title": "Insira um título humanamente legível para este recurso.",
+      "description": "Insira a descrição/explicação detalhada deste recurso."
     }
-  ],
-  "title": "Busca e Salvamento"
+  ]
 }
