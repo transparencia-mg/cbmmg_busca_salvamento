@@ -1,35 +1,64 @@
-name: cbmmg_busca_salvamento
+name: cbmmg_explosao_e_incendio
 owner_org: corpo-de-bombeiros-militar-do-estado-de-minas-gerais
 profile: data-package
+title: Explosão e Incêndio
 resources:
-  - dialect:
-      delimiter: ;
-    encoding: utf-8-sig
+  - name: explosao_e_incendio
+    title: Ocorrências de explosão e incêndio por mês, município e unidade
+    description: >-
+      Quantidade de registros REDS de ocorrências de pronta resposta das classes
+      O01 (Explosão), O02 (Incêndio urbano), O03 (Perigo de explosão/incêndio) e
+      O04 (Incêndio em vegetação) da DIAO, desde janeiro de 2018. Cada linha
+      corresponde a uma combinação de ano, mês, natureza, município e unidade do
+      CBMMG, e a coluna quantidade_ocorrencias traz o total dessa combinação.
+      Combinações sem nenhuma ocorrência não aparecem no arquivo: se um município
+      não tem linha em determinado mês, nenhuma ocorrência foi registrada ali
+      naquele mês. Arquivo CSV, codificação UTF-8 com BOM, separador ponto e
+      vírgula (;) e uma linha de cabeçalho.
+    path: data/explosao_e_incendio.csv
+    scheme: file
     format: csv
+    encoding: utf-8-sig
     hashing: md5
-    name: busca-e-salvamento
-    path: data/busca-e-salvamento.csv
     profile: tabular-data-resource
+    dialect:
+      delimiter: ";"
+      header: true
     schema:
       fields:
         - name: ano
           type: integer
+          title: Ano
+          description: "Ano do fato."
         - name: mes
           type: integer
+          title: Mês
+          description: "Mês do fato, de 1 a 12, sem zero à esquerda."
         - name: natureza_codigo
           type: string
+          title: Código da natureza
+          description: "Código da natureza da ocorrência conforme a DIAO (ex.: O02001)."
         - name: natureza_descricao
           type: string
+          title: Descrição da natureza
+          description: "Descrição da natureza, em maiúsculas e sem acentos, conforme vigente na data do registro. Um mesmo código pode aparecer com mais de uma descrição."
         - name: cdmunicipioibge6
-          type: integer
+          type: string
+          title: Código IBGE do município
+          description: "Código IBGE do município com 6 dígitos (sem o dígito verificador)."
         - name: dsmunicipiouf
           type: string
+          title: Município
+          description: "Nome do município seguido da sigla da UF (ex.: Abaeté-MG)."
         - name: rmbh
           type: string
+          title: Região Metropolitana de Belo Horizonte
+          description: "Indica se o município pertence à Região Metropolitana de Belo Horizonte: S (sim) ou N (não)."
         - name: nome_unidade
           type: string
+          title: Unidade do CBMMG
+          description: "Unidade do CBMMG responsável pelo registro, com a nomenclatura da estrutura organizacional da época."
         - name: quantidade_ocorrencias
           type: integer
-    scheme: file
-    title: Busca e Salvamento
-title: Busca e Salvamento
+          title: Quantidade de ocorrências
+          description: "Quantidade de registros REDS na combinação da linha."
