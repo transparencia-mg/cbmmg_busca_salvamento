@@ -32,5 +32,5 @@ resources:
           type: string
         - name: quantidade_ocorrencias
           type: integer
-    title: Insira um título humanamente legível para este recurso.
-    description: Insira a descrição/explicação detalhada deste recurso.
+    title: Busca e Salvamento
+title: Busca e Salvamento
