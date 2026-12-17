@@ -2,7 +2,7 @@
   "name": "cbmmg_explosao_e_incendio",
   "owner_org": "corpo-de-bombeiros-militar-do-estado-de-minas-gerais",
   "profile": "data-package",
-  "title": "Explosão e Incêndio",
+  "title": "Busca e Salvamento",
   "resources": [
     {
       "path": "data/busca-e-salvamento.csv",
@@ -55,8 +55,7 @@
           }
         ]
       },
-      "title": "Insira um título humanamente legível para este recurso.",
-      "description": "Insira a descrição/explicação detalhada deste recurso."
+      "title": "Busca e Salvamento"
     }
   ]
 }
