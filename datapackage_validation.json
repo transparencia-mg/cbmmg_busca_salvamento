@@ -1,11 +1,10 @@
 {
   "version": "4.16.6",
-  "time": 3.802,
+  "time": 3.641,
   "errors": [],
   "tasks": [
     {
       "resource": {
-        "description": "Insira a descrição/explicação detalhada deste recurso.",
         "dialect": {
           "delimiter": ";"
         },
@@ -56,7 +55,7 @@
           ]
         },
         "scheme": "file",
-        "title": "Insira um título humanamente legível para este recurso.",
+        "title": "Busca e Salvamento",
         "stats": {
           "hash": "b9559f7370f46eb5ff2c5460614a2aa8",
           "bytes": 19478893,
@@ -64,7 +63,7 @@
           "rows": 187463
         }
       },
-      "time": 3.791,
+      "time": 3.63,
       "scope": [
         "hash-count-error",
         "byte-count-error",
