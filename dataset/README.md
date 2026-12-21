@@ -1,6 +1,14 @@
 Este conjunto de dados traz a quantidade de registros de ocorrências de busca e salvamento atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e unidade do CBMMG. O conjunto abrange as seguintes classes de naturezas da Diretriz Integrada de Ações e Operações (DIAO):
 
-| Classe | Descrição | |--------|-----------| | S01 | Salvamento aquático | | S02 | Mergulho autônomo | | S03 | Salvamento em altura | | S04 | Salvamento terrestre típico | | S05 | Salvamento terrestre – acidente de trânsito com vítima | | S06 | Salvamento terrestre – diversos | | S07 | Salvamento terrestre – PP/QBRN (produtos perigosos e agentes químicos, biológicos, radiológicos e nucleares) |
+| Classe | Descrição | 
+|--------|-----------| 
+| S01 | Salvamento aquático | 
+| S02 | Mergulho autônomo | 
+| S03 | Salvamento em altura | 
+| S04 | Salvamento terrestre típico | 
+| S05 | Salvamento terrestre – acidente de trânsito com vítima | 
+| S06 | Salvamento terrestre – diversos | 
+| S07 | Salvamento terrestre – PP/QBRN (produtos perigosos e agentes químicos, biológicos, radiológicos e nucleares) |
 
 # Recorte: ocorrências de pronta resposta
 Este conjunto reúne as ocorrências classificadas como de pronta resposta[^1], ocorrências de urgência e emergência típicas de bombeiro, em que a população ou outro órgão aciona o CBMMG e uma guarnição é enviada para o atendimento. O critério de pronta resposta, definido em 2022, foi aplicado a todo o período da base, inclusive aos anos de 2018 a 2021.
@@ -19,17 +27,39 @@ A tabela de naturezas da DIAO passou por revisões ao longo do período coberto.
 a) Revisão de dezembro de 2020 (em vigor a partir de 2021)
 Criação da classe S07 – Salvamento terrestre – PP/QBRN, com as naturezas:
 
-| Código | Descrição | |--------|-----------| | S07001 | Vazamento de GLP/gás natural (cozinha) | | S07002 | Vazamento de combustível em local de abastecimento/similar | | S07003 | Vazamento de fluido em cilindros/vasos de pressão | | S07004 | Vazamento de produto QBRN | | S07005 | Ameaça de bomba | | S07006 | Acidente com agente biológico/bacteriológico | | S07007 | Acidente com agente infeccioso (resíduo hospitalar) | | S07008 | Acidente com agente químico | | S07009 | Acidente com agente radiológico | | S07010 | Acidente com agente nuclear |
+| Código | Descrição | 
+|--------|-----------| 
+| S07001 | Vazamento de GLP/gás natural (cozinha) | 
+| S07002 | Vazamento de combustível em local de abastecimento/similar | 
+| S07003 | Vazamento de fluido em cilindros/vasos de pressão | | S07004 | Vazamento de produto QBRN | 
+| S07005 | Ameaça de bomba | 
+| S07006 | Acidente com agente biológico/bacteriológico | 
+| S07007 | Acidente com agente infeccioso (resíduo hospitalar) | 
+| S07008 | Acidente com agente químico | 
+| S07009 | Acidente com agente radiológico | 
+| S07010 | Acidente com agente nuclear |
 
 As naturezas S07001 a S07005 têm a mesma descrição das naturezas O03003 a O03007, da classe O03 (Perigo de explosão/incêndio). A partir de 2021, esses atendimentos passaram a ser registrados na classe S07. Para comparar essas ocorrências ao longo de todo o período, é preciso considerar os dois códigos. Os dados de 2018 a 2020 estão no conjunto Explosão e Incêndio.
 
 ## Outras naturezas criadas:
 
-| Código | Descrição | |--------|-----------| | S03016 | Salvamento de praticante de paraglider, asa-delta e assemelhados | | S04018 | Busca de cadáver com uso de cães | | S04019 | Realização de cinoterapia | | S04020 | Pessoa ou animal preso no interior do veículo | | S04021 | Recuperação de bens em local de difícil acesso | | S06011 | Corte de árvore caída sobre veículo |
+| Código | Descrição | 
+|--------|-----------|
+| S03016 | Salvamento de praticante de paraglider, asa-delta e assemelhados |
+| S04018 | Busca de cadáver com uso de cães | 
+| S04019 | Realização de cinoterapia |
+| S04020 | Pessoa ou animal preso no interior do veículo |
+| S04021 | Recuperação de bens em local de difícil acesso |
+| S06011 | Corte de árvore caída sobre veículo |
 
 ## Naturezas que tiveram o escopo ampliado:
 
-| Código | Descrição antiga (período) | Descrição atual | |--------|----------------------------|-----------------| | S04003 | Acidente com maquinário agrícola (2018–2021) | Acidente com maquinário | | S04005 | Deslizamento / soterramento (2018–2021) | Deslizamento/soterramento/corrida de massa | | S04013 | Busca e recuperação de cadáver em terra (2018–2021) | Busca e recuperação de cadáver em terra/edificações | | S04014 | Salvamento de pessoa com dedo estrangulado por anel (2018–2021) | Salvamento de pessoa com objeto preso ao corpo |
+| Código | Descrição antiga (período) | Descrição atual |
+|--------|----------------------------|-----------------|
+| S04003 | Acidente com maquinário agrícola (2018–2021) | Acidente com maquinário |
+| S04005 | Deslizamento / soterramento (2018–2021) | Deslizamento/soterramento/corrida de massa |
+| S04013 | Busca e recuperação de cadáver em terra (2018–2021) | Busca e recuperação de cadáver em terra/edificações | 
+| S04014 | Salvamento de pessoa com dedo estrangulado por anel (2018–2021) | Salvamento de pessoa com objeto preso ao corpo |
 
 Nesses casos, a série a partir de 2021 inclui situações que antes eram registradas em outras naturezas. Por isso, o crescimento observado não corresponde necessariamente a um aumento real das ocorrências.
 
