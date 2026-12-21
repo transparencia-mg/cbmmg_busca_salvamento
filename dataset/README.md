@@ -1,64 +1,48 @@
-Este conjunto de dados traz a quantidade de registros de ocorrências de explosão e incêndio atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e unidade do CBMMG e abrangem as classes O01 (Explosão), O02 (Incêndio urbano), O03 (Perigo de explosão/incêndio) e O04 (Incêndio em vegetação) da [Diretriz Integrada de Ações e Operações (DIAO)](https://diao.sids.mg.gov.br/ii-tipicas-bm).
+Este conjunto de dados traz a quantidade de registros de ocorrências de busca e salvamento atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e unidade do CBMMG. O conjunto abrange as seguintes classes de naturezas da Diretriz Integrada de Ações e Operações (DIAO):
 
-**Recorte: ocorrências de pronta resposta**
+| Classe | Descrição | |--------|-----------| | S01 | Salvamento aquático | | S02 | Mergulho autônomo | | S03 | Salvamento em altura | | S04 | Salvamento terrestre típico | | S05 | Salvamento terrestre – acidente de trânsito com vítima | | S06 | Salvamento terrestre – diversos | | S07 | Salvamento terrestre – PP/QBRN (produtos perigosos e agentes químicos, biológicos, radiológicos e nucleares) |
 
-Este conjunto reúne as ocorrências classificadas como de pronta resposta: ocorrências de urgência e emergência típicas de bombeiro, em que a população ou outro órgão aciona o CBMMG e uma guarnição é enviada para o atendimento. O critério de pronta resposta, definido em 2022, foi aplicado a todo o período da base, inclusive aos anos de 2018 a 2021.
+# Recorte: ocorrências de pronta resposta
+Este conjunto reúne as ocorrências classificadas como de pronta resposta[^1], ocorrências de urgência e emergência típicas de bombeiro, em que a população ou outro órgão aciona o CBMMG e uma guarnição é enviada para o atendimento. O critério de pronta resposta, definido em 2022, foi aplicado a todo o período da base, inclusive aos anos de 2018 a 2021.
 
-Conforme a Resolução CBMMG nº 1.086, de 8 de novembro de 2022, as ocorrências de pronta resposta são as naturezas típicas de bombeiro previstas na DIAO, excluídas as terminadas em .999. Elas abrangem incêndio e explosão (O01 a O04), P03001 e P03002, busca e salvamento (S01 a S07) e atendimento pré-hospitalar (V01 a V04). Este conjunto contempla as classes O01 a O04.
-
-**Fonte dos dados**
-
+# Fonte dos dados
 Os dados foram extraídos da Base Integrada de Segurança Pública (BISP), módulo Registro de Eventos de Defesa Social (REDS), um sistema integrado de registro de ocorrências de Minas Gerais.
 
-**Período e atualização**
+# Período e atualização
+Os dados começam em janeiro de 2018 e são atualizados mensalmente, com defasagem de um a três meses em relação ao mês corrente.
 
-Os dados começam em janeiro de 2018 e são atualizados mensalmente, com defasagem de um a três meses em relação ao mês corrente. O REDS permite registrar hoje um fato ocorrido em data anterior, e alguns registros só são fechados dias depois do atendimento. Por isso, o último mês disponível pode estar incompleto, e os números dos meses mais recentes podem mudar entre uma atualização e outra. Esses meses ficam completos nas atualizações seguintes.
+O REDS permite registrar hoje um fato ocorrido em data anterior, e alguns registros só são fechados dias depois do atendimento. Por isso, o último mês disponível pode estar incompleto, e os números dos meses mais recentes podem mudar entre uma atualização e outra. Esses meses ficam completos nas atualizações seguintes.
 
-**Mudanças na tabela de naturezas**
+# Mudanças na tabela de naturezas
+A tabela de naturezas da DIAO passou por revisões ao longo do período coberto. A descrição de cada linha é a que estava em vigor quando a ocorrência foi registrada. Por isso, um mesmo código pode aparecer com mais de uma descrição, e algumas naturezas só existem a partir de determinada data. Para séries históricas, recomenda-se observar o código e a descrição juntos.
 
-A tabela de naturezas da DIAO foi revisada ao longo do período. A descrição de cada linha é a que estava em vigor quando a ocorrência foi registrada. Por isso, um mesmo código pode aparecer com mais de uma descrição, e algumas séries começam ou terminam no meio do período. Para séries históricas, recomenda-se observar o código e a descrição juntos.
+a) Revisão de dezembro de 2020 (em vigor a partir de 2021)
+Criação da classe S07 – Salvamento terrestre – PP/QBRN, com as naturezas:
 
-*a) Códigos cujo significado mudou*
+| Código | Descrição | |--------|-----------| | S07001 | Vazamento de GLP/gás natural (cozinha) | | S07002 | Vazamento de combustível em local de abastecimento/similar | | S07003 | Vazamento de fluido em cilindros/vasos de pressão | | S07004 | Vazamento de produto QBRN | | S07005 | Ameaça de bomba | | S07006 | Acidente com agente biológico/bacteriológico | | S07007 | Acidente com agente infeccioso (resíduo hospitalar) | | S07008 | Acidente com agente químico | | S07009 | Acidente com agente radiológico | | S07010 | Acidente com agente nuclear |
 
-- **O02002**: em 2018, "Incêndio em edificação coletiva/hospedagem"; hoje, "Incêndio em residência/habitação multifamiliar (apartamento)".
-- **O02007**: em 2018, "Incêndio em quartéis/delegacias"; hoje, "Incêndio em edificação coletiva/hospedagem".
-- **O04003**: de 2018 a 2021, "Incêndio em produção agrícola/pasto"; hoje, "Incêndio em produção agrícola".
+As naturezas S07001 a S07005 têm a mesma descrição das naturezas O03003 a O03007, da classe O03 (Perigo de explosão/incêndio). A partir de 2021, esses atendimentos passaram a ser registrados na classe S07. Para comparar essas ocorrências ao longo de todo o período, é preciso considerar os dois códigos. Os dados de 2018 a 2020 estão no conjunto Explosão e Incêndio.
 
-A partir de 2021, o incêndio em pasto ganhou código próprio, O04013 (Incêndio em pasto). Por isso, O04003 cai bruscamente a partir de 2021 e O04013 só aparece desse ano em diante. Para comparar pasto ao longo de todo o período, é preciso considerar os dois códigos.
+## Outras naturezas criadas:
 
-*b) Códigos que só tiveram a redação alterada*
+| Código | Descrição | |--------|-----------| | S03016 | Salvamento de praticante de paraglider, asa-delta e assemelhados | | S04018 | Busca de cadáver com uso de cães | | S04019 | Realização de cinoterapia | | S04020 | Pessoa ou animal preso no interior do veículo | | S04021 | Recuperação de bens em local de difícil acesso | | S06011 | Corte de árvore caída sobre veículo |
 
-- **O01001**: em 2018, "Explosão em residência (casa/apartamento)"; hoje, "Explosão em residência/habitação unifamiliar (casa)".
-- **O01027**: de 2018 a 2021, "Explosão em veículo automotor (exceto tanque de carga)"; hoje, "Explosão veic. automotor (exceto tanque/ônibus/micro-ônibus)".
-- **O02001**: em 2018, "Incêndio em residência (casa/apartamento)"; hoje, "Incêndio em residência/habitação unifamiliar (casa)".
-- **O02027**: de 2018 a 2021, "Incêndio em veículo automotor (exceto tanque de carga)"; hoje, "Incêndio veic. automotor (exceto tanque/ônibus/micro-ônibus)".
+## Naturezas que tiveram o escopo ampliado:
 
-Em O01001 e O02001, a descrição antiga incluía apartamentos. Nos registros com essa descrição (2018), não dá para separar casas de apartamentos. Em O01027 e O02027, a descrição atual exclui ônibus e micro-ônibus, que passaram a ter códigos próprios: O01042 (explosão) e O02042 (incêndio).
+| Código | Descrição antiga (período) | Descrição atual | |--------|----------------------------|-----------------| | S04003 | Acidente com maquinário agrícola (2018–2021) | Acidente com maquinário | | S04005 | Deslizamento / soterramento (2018–2021) | Deslizamento/soterramento/corrida de massa | | S04013 | Busca e recuperação de cadáver em terra (2018–2021) | Busca e recuperação de cadáver em terra/edificações | | S04014 | Salvamento de pessoa com dedo estrangulado por anel (2018–2021) | Salvamento de pessoa com objeto preso ao corpo |
 
-*c) Naturezas criadas a partir de 2021*
+Nesses casos, a série a partir de 2021 inclui situações que antes eram registradas em outras naturezas. Por isso, o crescimento observado não corresponde necessariamente a um aumento real das ocorrências.
 
-- O01040: Explosão em múltiplas edificações
-- O01041: Explosão em imóvel abandonado
-- O01042: Explosão em ônibus/micro-ônibus
-- O02040: Incêndio em múltiplas edificações
-- O02041: Incêndio em imóvel abandonado
-- O02042: Incêndio em ônibus/micro-ônibus
-- O04013: Incêndio em pasto
-- O04014: Incêndio às margens de rodovia
-- O04015: Incêndio em canavial
+b) Busca com cães em deslizamento ou soterramento
+A natureza S04017 – Busca com cães de vítima em deslizamento/soterramento não consta mais na DIAO. Essas buscas passaram a ser registradas em S04016, que hoje abrange deslizamento, soterramento e estruturas colapsadas.
 
-*d) Naturezas sem registros depois de 2021*
+c) Uso do código de classe em 2018 e 2019
+Em 2018 e 2019 há registros com o código S01000 (Busca/salvamento afogamento), que é o código da própria classe S01, sem natureza específica.
 
-Na classe O03 (Perigo de explosão/incêndio), só O03001 (perigo em acidente de trânsito) e O03002 (superaquecimento de panela) aparecem depois de 2021. As naturezas abaixo têm registros apenas até 2021:
+d) Descrições na base e no site da DIAO
+Algumas descrições do REDS diferem da redação atual do site da DIAO. Por exemplo, S03015 aparece na base como "Salvamento de suicida" e no site como "Salvamento em altura em tentativa de suicídio". Prevalece o código da natureza.
 
-- O03003: Vazamento de GLP/gás natural
-- O03004: Vazamento de combustível em local de abastecimento
-- O03005: Vazamento de fluido em cilindros/vasos de pressão
-- O03006: Vazamento de produto QBRN
-- O03007: Ameaça de bomba
+e) Naturezas com poucos registros
+Algumas naturezas podem ter poucos ou nenhum registro em determinados anos. Isso reflete a raridade desses eventos e não é falha na extração.
 
-Por isso, a classe O03 tem uma queda acentuada a partir de 2022 que não corresponde a uma redução real dessas ocorrências, mas à mudança na classificação.
-
-*e) Naturezas com poucos registros*
-
-Algumas naturezas, sobretudo de explosão, aparecem em apenas um ou poucos anos. Isso reflete a raridade desses eventos e não é falha na extração.
+[^1]: Ocorrências de pronta resposta: conforme a Resolução CBMMG nº 1.086, de 8 de novembro de 2022, são as naturezas de ocorrências típicas de bombeiro previstas na DIAO, excluídas as terminadas em .999. Elas abrangem incêndio e explosão (O01, O02, O03 e O04), P03001 e P03002, busca e salvamento (S01 a S07) e atendimento pré-hospitalar (V01 a V04). Este conjunto de dados contempla as classes S01 a S07.
