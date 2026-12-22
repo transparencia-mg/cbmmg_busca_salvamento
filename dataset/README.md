@@ -1,15 +1,22 @@
 Este conjunto de dados traz a quantidade de registros de ocorrências de busca e salvamento atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e unidade do CBMMG. O conjunto abrange as seguintes classes de naturezas da Diretriz Integrada de Ações e Operações (DIAO):
 
-
-| Classe | Descrição |
-|:---|:---|
-| S01 | Salvamento aquático |
-| S02 | Mergulho autônomo |
-| S03 | Salvamento em altura | 
-| S04 | Salvamento terrestre típico | 
-| S05 | Salvamento terrestre – acidente de trânsito com vítima | 
-| S06 | Salvamento terrestre – diversos | 
-| S07 | Salvamento terrestre – PP/QBRN (produtos perigosos e agentes químicos, biológicos, radiológicos e nucleares) |
+<table>
+<thead>
+<tr>
+<th>Classe</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>S01</td><td>Salvamento aquático</td></tr>
+<tr><td>S02</td><td>Mergulho autônomo</td></tr>
+<tr><td>S03</td><td>Salvamento em altura</td></tr>
+<tr><td>S04</td><td>Salvamento terrestre típico</td></tr>
+<tr><td>S05</td><td>Salvamento terrestre – acidente de trânsito com vítima</td></tr>
+<tr><td>S06</td><td>Salvamento terrestre – diversos</td></tr>
+<tr><td>S07</td><td>Salvamento terrestre – PP/QBRN (produtos perigosos e agentes químicos, biológicos, radiológicos e nucleares)</td></tr>
+</tbody>
+</table>
 
 # Recorte: ocorrências de pronta resposta
 Este conjunto reúne as ocorrências classificadas como de pronta resposta[^1], ocorrências de urgência e emergência típicas de bombeiro, em que a população ou outro órgão aciona o CBMMG e uma guarnição é enviada para o atendimento. O critério de pronta resposta, definido em 2022, foi aplicado a todo o período da base, inclusive aos anos de 2018 a 2021.
