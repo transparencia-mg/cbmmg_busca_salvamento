@@ -1,9 +1,9 @@
 Este conjunto de dados traz a quantidade de registros de ocorrências de busca e salvamento atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e unidade do CBMMG. O conjunto abrange as seguintes classes de naturezas da Diretriz Integrada de Ações e Operações (DIAO):
 
-| Classe | Descrição | 
-|--------|-----------| 
-| S01 | Salvamento aquático | 
-| S02 | Mergulho autônomo | 
+Classe; Descrição
+S01;Salvamento aquático 
+S02;Mergulho autônomo
+
 | S03 | Salvamento em altura | 
 | S04 | Salvamento terrestre típico | 
 | S05 | Salvamento terrestre – acidente de trânsito com vítima | 
